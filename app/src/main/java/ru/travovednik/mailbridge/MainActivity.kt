@@ -1,6 +1,8 @@
 package ru.travovednik.mailbridge
 
-import android.app.*
+import android.app.NotificationChannel
+import android.app.NotificationManager
+import android.app.Service
 import android.content.Intent
 import android.os.Build
 import android.os.Bundle
